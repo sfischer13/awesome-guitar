@@ -91,6 +91,7 @@ You might also like [awesome-sheet-music](https://github.com/adius/awesome-sheet
 - [Guitar Dashboard](http://guitardashboard.com/) - Interactive fretboard and circle of fifths.
 - [guitar-tuner](https://github.com/googlearchive/guitar-tuner) - Web-based guitar tuner.
 - [arpeggio](https://github.com/korywakefield/arpeggio) - Chord naming app.
+- [ChordName](https://chordname.com/) - Reverse chord finder for guitar and piano; name a chord from the frets or keys you play.
 - [guitar](https://github.com/1j01/guitar) - Interactive fretboard and tablature editor.
 - [Guitar Bro](https://github.com/makaroni4/guitar_bro) - Browser game for learning notes on the guitar.
 - [GuitarStack](https://github.com/lucaong/guitarstack) - Browser-based effect stack for electric guitars.
