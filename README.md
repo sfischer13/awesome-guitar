@@ -57,6 +57,7 @@ You might also like [awesome-sheet-music](https://github.com/adius/awesome-sheet
 ### Practice
 
 - [/r/guitarlessons](https://www.reddit.com/r/guitarlessons/) - Subbreddit for questions about learning to play guitar.
+- [LibreGuitar](https://github.com/shubhamshnd/libreguitar) - Free, open-source beginner course for Mac and Windows that listens through the microphone and checks your chords.
 
 ### Theory
 
