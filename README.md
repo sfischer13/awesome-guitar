@@ -63,6 +63,7 @@ You might also like [awesome-sheet-music](https://github.com/adius/awesome-sheet
 - [Open Music Theory](http://openmusictheory.com/) - Open-source, interactive, online textbook.
 - [teoría](http://teoria.com/) - Tutorials, exercises, reference and articles about music theory.
 - [/r/musictheory](https://www.reddit.com/r/musictheory/) - Subreddit about music theory.
+- [Guitar Physics](https://seetheatlas.com/guitar-physics/) - Interactive 3D guitar model illustrating string standing waves, harmonics, and fret intervals.
 
 ## Playing
 
